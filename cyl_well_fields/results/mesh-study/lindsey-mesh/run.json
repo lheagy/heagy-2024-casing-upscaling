@@ -1,0 +1,115 @@
+{
+  "args": {
+    "label": "lindsey-mesh",
+    "a": 0.04,
+    "b": 0.05,
+    "casing_length": 500.0,
+    "sigma_casing": 5000000.0,
+    "mur": [
+      1,
+      25,
+      100
+    ],
+    "sigma_back": 0.1,
+    "sigma_air": 0.0001,
+    "src_z": -515.0,
+    "src_dz": 10.0,
+    "freqs": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "r_obs": [
+      0.06
+    ],
+    "z_min": -600.0,
+    "z_max": -1.0,
+    "dz_out": 0.5,
+    "csx1": null,
+    "csx2": 25.0,
+    "pfx": 1.3,
+    "npadx": 15,
+    "domain_x": 600.0,
+    "csz": 0.5,
+    "pfz": 1.3,
+    "npadz": 28,
+    "core_extra": 20.0,
+    "control_tol": 0.02,
+    "no_plots": true
+  },
+  "csx1": 0.0012500000000000002,
+  "n_cells": 134048,
+  "shape_cells": [
+    118,
+    1,
+    1136
+  ],
+  "geometry": {
+    "wall_cells": 8,
+    "wall_inner_r_on_mesh": 0.04000000000000003,
+    "wall_outer_r_on_mesh": 0.05000000000000004,
+    "faces_at_a_and_b": true,
+    "node_at_casing_bottom": true,
+    "nodes_at_source_ends": true,
+    "source_top_z_modelled": -510.2499999999998,
+    "source_bottom_z_modelled": -520.2499999999998
+  },
+  "timings": {
+    "control": 9.161401987075806,
+    "no casing": 7.17892599105835,
+    "mu_r=1": 7.149531841278076,
+    "mu_r=25": 7.109055995941162,
+    "mu_r=100": 7.196983098983765
+  },
+  "control": [
+    {
+      "r": 0.06,
+      "f": 0.1,
+      "Er_max": 0.1499017646246229,
+      "Er_median": 0.04185625406664296,
+      "Ez_max": 0.08728547860251938,
+      "Ez_median": 0.028071650819290084,
+      "passed": false
+    },
+    {
+      "r": 0.06,
+      "f": 1.0,
+      "Er_max": 0.14990183347289915,
+      "Er_median": 0.04185734199716283,
+      "Ez_max": 0.08728906092444454,
+      "Ez_median": 0.028043189648156452,
+      "passed": false
+    },
+    {
+      "r": 0.06,
+      "f": 10.0,
+      "Er_max": 0.14990702543657738,
+      "Er_median": 0.04197599509533491,
+      "Ez_max": 0.0874668135518817,
+      "Ez_median": 0.02905814357877274,
+      "passed": false
+    },
+    {
+      "r": 0.06,
+      "f": 100.0,
+      "Er_max": 0.15024750596735328,
+      "Er_median": 0.04554060315874022,
+      "Ez_max": 0.09020512623916302,
+      "Ez_median": 0.03708555266904407,
+      "passed": false
+    }
+  ],
+  "control_pass": false,
+  "git_commit": "3393473",
+  "simpeg": "0.26.0",
+  "discretize": "0.13.0",
+  "cases": [
+    "no casing",
+    "mu_r=1",
+    "mu_r=25",
+    "mu_r=100"
+  ],
+  "time_convention": "e^{+iwt}, quasi-static",
+  "source_current_A": 1.0
+}

@@ -1,0 +1,82 @@
+{
+  "args": {
+    "label": "wall24-100Hz",
+    "a": 0.04,
+    "b": 0.05,
+    "casing_length": 500.0,
+    "sigma_casing": 5000000.0,
+    "mur": [
+      25.0,
+      100.0
+    ],
+    "sigma_back": 0.1,
+    "sigma_air": 0.0001,
+    "src_z": -515.5,
+    "src_dz": 10.0,
+    "freqs": [
+      100.0
+    ],
+    "r_obs": [
+      0.06
+    ],
+    "z_min": -600.0,
+    "z_max": -1.0,
+    "dz_out": 0.5,
+    "csx1": 0.0004166666666666667,
+    "csx2": 0.5,
+    "pfx": 1.3,
+    "npadx": 35,
+    "domain_x": 100.0,
+    "csz": 1.0,
+    "pfz": 1.3,
+    "npadz": 28,
+    "core_extra": 100.0,
+    "control_tol": 0.02,
+    "no_plots": true
+  },
+  "csx1": 0.0004166666666666667,
+  "n_cells": 255906,
+  "shape_cells": [
+    378,
+    1,
+    677
+  ],
+  "geometry": {
+    "wall_cells": 24,
+    "wall_inner_r_on_mesh": 0.040000000000000015,
+    "wall_outer_r_on_mesh": 0.05000000000000008,
+    "faces_at_a_and_b": true,
+    "node_at_casing_bottom": true,
+    "nodes_at_source_ends": false,
+    "source_top_z_modelled": -510.49999999999875,
+    "source_bottom_z_modelled": -520.4999999999987
+  },
+  "timings": {
+    "control": 6.26715874671936,
+    "no casing": 4.367491722106934,
+    "mu_r=25": 4.496659994125366,
+    "mu_r=100": 4.459821939468384
+  },
+  "control": [
+    {
+      "r": 0.06,
+      "f": 100.0,
+      "Er_max": 0.016298495690031223,
+      "Er_median": 0.0021475621722147746,
+      "Ez_max": 0.008949127228854584,
+      "Ez_median": 0.003222997519365704,
+      "passed": true
+    }
+  ],
+  "control_pass": true,
+  "git_commit": "3393473",
+  "simpeg": "0.26.0",
+  "discretize": "0.13.0",
+  "cases": [
+    "no casing",
+    "mu_r=25",
+    "mu_r=100"
+  ],
+  "time_convention": "e^{+iwt}, quasi-static",
+  "source_current_A": 1.0
+}

@@ -1,0 +1,33 @@
+# Environment for running the casing-upscaling notebooks with the latest SimPEG.
+# Built 2026-12-03: SimPEG 0.26.0, discretize 0.13.0, geoana 0.9.0,
+# pymatsolver 0.5.1, pydiso 0.3.1, Python 3.12.
+#
+# Create with:
+#     conda env create -f environment.yml
+#
+# On an Intel Mac with an old conda (4.x) the solve can hang for many minutes,
+# and conda may misreport macOS as 10.16. If so, use:
+#     CONDA_OVERRIDE_OSX=15.3 conda env create -f environment.yml
+# (pydiso, the Pardiso solver, comes from conda-forge because pip has no
+# Intel-Mac wheel for it; everything else comes from pip.)
+name: casing-upscaling
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pydiso=0.3.1          # Pardiso direct solver used by the notebooks
+  - pip
+  - pip:
+      - simpeg==0.26.0
+      - discretize==0.13.0
+      - geoana==0.9.0
+      - pymatsolver==0.5.1
+      - numpy
+      - scipy
+      - matplotlib
+      - pandas
+      - scikit-learn
+      - jupyterlab
+      - ipykernel
+      - ipywidgets
+      - pytest
